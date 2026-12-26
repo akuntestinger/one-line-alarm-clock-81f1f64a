@@ -9,6 +9,8 @@ Say to Your Alarm Clock**: one line, 1-160 characters, that you say to your
 alarm clock when it goes off and you do not want to get up. This one
 negotiates for nine more minutes by offering to finally fold the laundry
 that has been living on the chair since Tuesday — even the fitted sheet.
+The 7:09 is the tell: one standard nine-minute snooze past a 7:00 alarm,
+which is exactly the deal being begged for.
 
 ## Run it
 

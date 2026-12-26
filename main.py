@@ -5,7 +5,9 @@ Writes a single line (1-160 characters, UTF-8) to entry.txt in the
 output directory given by MAKEFUN_OUTPUT_DIR (default /output).
 The line is what you say to your alarm clock when it goes off and
 you do not want to get up: a snooze negotiation, a promise of five
-more minutes.
+more minutes. The 7:09 in the line is one nine-minute snooze past a
+7:00 alarm — the classic single snooze, bargained for with a chore
+that has been put off since Tuesday.
 """
 
 import os
